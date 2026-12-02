@@ -1,12 +1,12 @@
 {
-  "version": "0.35.0",
+  "version": "0.36.0",
   "description": "Rust-native, library-first coding-agent runtime and terminal CLI",
   "homepage": "https://rpi.laofu.online/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/bigfish1913/pi-rust/releases/download/v0.35.0/rpi-v0.35.0-x86_64-pc-windows-msvc.zip",
-      "hash": "f31eea7c50c3de1505aa214313038fc2fd99ce195033e3edecf86ac6d6eef6db"
+      "url": "https://github.com/bigfish1913/pi-rust/releases/download/v0.36.0/rpi-v0.36.0-x86_64-pc-windows-msvc.zip",
+      "hash": "504151a82a40d03786798e9ec61293e25dc5ad6a10a02acf071bff029ec8f2a2"
     }
   },
   "bin": "rpi.exe",
