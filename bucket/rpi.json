@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/bigfish1913/pi-rust/releases/download/v1.2.0/rpi-v1.2.0-x86_64-pc-windows-msvc.zip",
-      "hash": "56ac2ada1ccca81cbdd2969c3e50a7eec604043f6560e84244496478bf8e39ff"
+      "hash": "7a70de69b1fde8c21cd091d2f616a119910faa5877effefcbb46ab552a12aaaa"
     }
   },
   "bin": "rpi.exe",
